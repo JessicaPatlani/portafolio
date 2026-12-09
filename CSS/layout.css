@@ -1,0 +1,306 @@
+
+/* toda la pagina va a tener estas caracterisitcas (composicion) */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Century Gothic", sans-serif;
+}
+
+/* todos los colores que ocupo */
+/* el guion doble es para la variable que tiene el color, si le quito uno pues ya no esta bien decalarada*/
+:root {
+    --cream: #F5EFEC;
+    --blush: #E8DDD9;
+    --mauve: #96677C;
+    --wine: #572638;
+    --burgundy: #702C46
+}   
+
+
+
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background-color: #F5EFEC;
+    padding-top: 85px;
+}
+
+/* como tal el menu de arriba*/
+
+nav {
+    position: fixed;
+    top: 12px;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    width: 94%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 5px;
+
+    background: rgba(124, 103, 122, 0.863);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 16px;
+
+}
+
+.menu li a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: var(--cream);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.menu li a:hover {
+    background-color: var(--mauve);
+    transform: translateY(-2px);
+}
+
+/* para que no queden los cuadros arriba del menu */
+section {
+    scroll-margin-top: 100px;
+}
+
+.box, .box2 {
+    width: 90%;
+    max-width: 1150px;
+    margin: 70px auto;
+    padding: 45px;
+    border-radius: 24px;
+    position: relative;
+}
+
+/* la cajita donde esta i nombre y la foto*/
+.box {
+    background: var(--blush);
+    box-shadow: 0 10px 30px rgba(87,38,56,0.07);
+}
+
+.box-img {
+    border-radius: 20px 20px 20px 20px;
+}
+
+.box2 {
+    background: rgba(255,255,255,0.55);
+    border: 1px solid white;
+    box-shadow: 0 10px 30px rgba(87,38,56,0.06);
+}
+
+h1, h2 {
+    color: var(--burgundy);
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+/* =========================
+   PERFIL
+========================= */
+
+.perfil-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+
+.perfil-imagen {
+    width: 40%;
+    position: relative;
+}
+
+.box-img {
+    width: 85%;
+    max-width: 330px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 45% 45% 15px 15px;
+    border: 7px solid white;
+    box-shadow: 12px 12px 0 var(--rose);
+}
+
+.perfil-texto {
+    width: 55%;
+    text-align: left;
+}
+
+.perfil-texto h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.perfil-texto h3 {
+    color: var(--mauve);
+    margin-bottom: 25px;
+    font-weight: normal;
+    letter-spacing: 2px;
+}
+
+.perfil-texto p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* =========================
+   SOBRE MÍ
+========================= */
+
+#sobremi {
+    background: linear-gradient(
+        135deg,
+        #E8DDD9,
+        #F1E5E6
+    );
+}
+
+#sobremi p {
+    background: rgba(255,255,255,0.65);
+    padding: 22px;
+    margin: 20px 0;
+    border-left: 4px solid var(--burgundy);
+    border-radius: 0 15px 15px 0;
+
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+
+    transition: all 0.3s ease;
+}
+
+#sobremi p:hover {
+    transform: translateX(8px);
+    box-shadow: 0 8px 20px rgba(87,38,56,0.10);
+}
+
+/* =========================
+   HABILIDADES
+========================= */
+
+.box2 ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+
+    list-style: none;
+    width: 100%;
+    margin: 35px auto;
+}
+
+.box2 ul li {
+    min-height: 120px;
+    padding: 28px;
+    border-radius: 18px;
+
+    background: white;
+    border: 1px solid #E8DDD9;
+
+    box-shadow: 0 5px 15px rgba(87,38,56,0.06);
+
+    transition: all 0.35s ease;
+}
+
+.box2 ul li:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(87,38,56,0.15);
+    border-color: var(--rose);
+}
+
+.box2 ul li h3 {
+    color: var(--burgundy);
+    margin-bottom: 12px;
+}
+
+.box2 ul li p {
+    color: #75636C;
+    line-height: 1.6;
+}
+
+/* =========================
+   CONTACTO
+========================= */
+
+#contacto {
+    background: var(--wine);
+    color: var(--cream);
+}
+
+#contacto h2 {
+    color: var(--cream);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .menu {
+        width: 96%;
+        gap: 0;
+    }
+
+    .menu li a {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .box, .box2 {
+        width: 94%;
+        padding: 25px 18px;
+        margin: 40px auto;
+    }
+
+    .perfil-contenido {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .perfil-imagen,
+    .perfil-texto {
+        width: 100%;
+        text-align: center;
+    }
+
+    .box-img {
+        width: 75%;
+        height: 270px;
+    }
+
+    .perfil-texto h1 {
+        font-size: 30px;
+    }
+
+    .perfil-texto p {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .box2 ul {
+        grid-template-columns: 1fr;
+    }
+
+    #sobremi p {
+        font-size: 15px;
+    }
+}

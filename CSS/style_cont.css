@@ -1,0 +1,56 @@
+* {
+    font-family:"Century Gothic", sans-serif;
+}
+
+
+body
+{
+background-color: #F5EFEC;
+font-family: "Century Gothic", sans-serif;
+}
+
+
+.box2 ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 30px auto;
+    width: 85%;
+}
+
+.box2 ul li {
+    width: auto;
+    margin: 0;
+    padding: 25px;
+    min-height: 80px;
+    box-sizing: border-box;
+    border-radius: 15px;
+    transition: transform 0.5s ease;
+}
+
+/* que se alcen cuando pongo el cursor*/
+.box2 ul li:hover {
+    transform: translateY(-15px);
+}
+
+/* icono de arriba y de abajo de la izquierda*/
+.box2 ul li.box3 {
+    border-radius: 80px;
+    color: #493B57;
+    text-align: center;
+}
+
+/* iconos de la arriba y abajo pero del lado derecho */
+.box2 ul li.box4 {
+    border-radius: 80px;
+    color: #493B57;
+    text-align: center;
+}
+
+/* pequeña curvatura de los iconos */
+.box2 ul li.box3 img,
+.box2 ul li.box4 img {
+    border-radius: 30px;
+}
