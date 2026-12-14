@@ -15,7 +15,7 @@
     --blush: #E8DDD9;
     --mauve: #96677C;
     --wine: #572638;
-    --burgundy: #702C46
+    --burgundy: #702C46;
 }   
 
 
@@ -52,27 +52,29 @@ nav {
     width: 94%;
     max-width: 1200px;
     margin: auto;
-    padding: 5px;
+    padding: 8px 15px;
 
     background: rgba(124, 103, 122, 0.863);
     border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 16px;
+    border-radius: 16px;    
 
 }
 
 .menu li a {
     display: block;
-    padding: 14px 20px;
+    padding: 14px 25px;
     text-decoration: none;
     color: var(--cream);
     border-radius: 10px;
     transition: all 0.3s ease;
+    font-size: 16px;
 }
 
 .menu li a:hover {
     background-color: var(--mauve);
     transform: translateY(-2px);
 }
+
 
 /* para que no queden los cuadros arriba del menu */
 section {
@@ -120,27 +122,29 @@ h2 {
 }
 
 .perfil-imagen {
-    width: 40%;
-    position: relative;
+    width: 20%;
+    display: flex;
+    justify-content: center;
 }
 
 .box-img {
-    width: 85%;
-    max-width: 300px;
-    height: 300px;
+    width: 260px;
+    height: auto;
+    max-width: 150%;
     border-radius: 20px;
+    display: block;
 }
 
 
 .perfil-texto {
     width: 50%;
-    text-align: left;
-}
-
+    text-align: center;
+} 
 
 .perfil-texto h1 {
     font-size: 42px;
     margin-bottom: 10px;
+    
 }
 
 
@@ -259,7 +263,7 @@ h2 {
    RESPONSIVE
 ========================= */
 
-@media (max-width: 768px) {
+@media (max-width: 768px) { 
 
     .menu {
         width: 96%;
@@ -268,7 +272,7 @@ h2 {
 
     .menu li a {
         padding: 10px 8px;
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .box, .box2 {
@@ -278,19 +282,26 @@ h2 {
     }
 
     .perfil-contenido {
-        flex-direction: column;
+        grid-template-columns: 1fr;
         gap: 30px;
     }
 
     .perfil-imagen,
     .perfil-texto {
         width: 100%;
+    }
+
+    .perfil-imagen {
+        text-align: right;
+    }
+
+    .perfil-texto {
         text-align: center;
     }
 
     .box-img {
-        width: 75%;
-        height: 270px;
+        width: 220px;
+        max-width: 85%;
     }
 
     .perfil-texto h1 {
@@ -309,4 +320,5 @@ h2 {
     #sobremi p {
         font-size: 15px;
     }
+
 }
